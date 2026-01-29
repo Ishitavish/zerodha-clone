@@ -1,0 +1,24 @@
+.nav-link-custom {
+  font-weight: 500;
+  color: #333;
+  position: relative;
+}
+
+.nav-link-custom:hover {
+  color: #0d6efd;
+}
+
+.nav-link-custom::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #0d6efd;
+  left: 0;
+  bottom: -4px;
+  transition: width 0.3s ease;
+}
+
+.nav-link-custom:hover::after {
+  width: 100%;
+}
